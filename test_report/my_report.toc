@@ -1,0 +1,21 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1}Введение}{2}{}%
+\contentsline {section}{\numberline {2}Кинематическая модель}{2}{}%
+\contentsline {section}{\numberline {3}Решение обратной задачи кинематики}{4}{}%
+\contentsline {subsection}{\numberline {3.1}Постановка задачи}{4}{}%
+\contentsline {subsection}{\numberline {3.2}Определение конечной конфигурации}{4}{}%
+\contentsline {subsection}{\numberline {3.3}Построение траектории}{6}{}%
+\contentsline {subsection}{\numberline {3.4}Невязка уравнения кинетического момента}{7}{}%
+\contentsline {subsection}{\numberline {3.5}Численная оптимизация и проверка результата}{7}{}%
+\contentsline {subsection}{\numberline {3.6}Численный пример}{8}{}%
+\contentsline {section}{\numberline {4}Подведение инструмента с ограничениями на конечную конфигурацию}{9}{}%
+\contentsline {subsection}{\numberline {4.1}Выбор переменных и расчёт геометрии}{9}{}%
+\contentsline {subsection}{\numberline {4.2}От конечной конфигурации к пробному движению}{10}{}%
+\contentsline {subsection}{\numberline {4.3}Две формы невязки кинетического момента}{10}{}%
+\contentsline {subsection}{\numberline {4.4}Конечные условия и выбор решения}{11}{}%
+\contentsline {section}{\numberline {5}Движение отвёртки вдоль продольной оси}{13}{}%
+\contentsline {subsection}{\numberline {5.1}Переход от подведения к осевой подаче}{13}{}%
+\contentsline {subsection}{\numberline {5.2}Задание движения и разложение ошибки}{13}{}%
+\contentsline {subsection}{\numberline {5.3}Начальное приближение и баланс момента}{14}{}%
+\contentsline {subsection}{\numberline {5.4}Выбор траектории осевой подачи}{14}{}%
+\contentsline {subsection}{\numberline {5.5}Численная проверка подачи на 50 мм}{15}{}%

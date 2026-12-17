@@ -1,0 +1,19 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1}Введение}{2}{}%
+\contentsline {section}{\numberline {2}Кинематическая модель}{3}{}%
+\contentsline {section}{\numberline {3}Решение обратной задачи кинематики}{5}{}%
+\contentsline {subsection}{\numberline {3.1}Задание движения обобщённых координат}{5}{}%
+\contentsline {subsection}{\numberline {3.2}Закон сохранения кинетического момента}{6}{}%
+\contentsline {subsection}{\numberline {3.3}Оптимизация конечной конфигурации}{7}{}%
+\contentsline {subsubsection}{\numberline {3.3.1}Исходные данные численного примера}{8}{}%
+\contentsline {subsubsection}{\numberline {3.3.2}Результаты численного моделирования}{9}{}%
+\contentsline {subsection}{\numberline {3.4}Аналитическое извлечение углов из матрицы поворота}{9}{}%
+\contentsline {paragraph}{Приведение к последовательности \(3\!-\!1\!-\!3\).}{9}{}%
+\contentsline {subsubsection}{\numberline {3.4.1}Получение формул для последовательности \(XZY\)}{10}{}%
+\contentsline {subsubsection}{\numberline {3.4.2}Определение конечного положения основания}{13}{}%
+\contentsline {subsubsection}{\numberline {3.4.3}Минимизация функционала после аналитического определения конечных координат}{13}{}%
+\contentsline {subsubsection}{\numberline {3.4.4}Результаты расчёта с аналитическим восстановлением конечной конфигурации}{14}{}%
+\contentsline {subsection}{\numberline {3.5}Сравнение результатов двух способов}{15}{}%
+\contentsline {section}{\numberline {A}Графики управляемых координат}{17}{}%
+\contentsline {section}{\numberline {B}Графики неуправляемых координат}{18}{}%
+\contentsline {section}{\numberline {C}Движение отвёртки в абсолютной системе координат}{19}{}%
